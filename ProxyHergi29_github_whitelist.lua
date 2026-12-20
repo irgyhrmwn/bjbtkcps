@@ -1,5 +1,3 @@
--- Hergi | Lua 5.4 bytecode loader (obfuscated payload)
--- Requires Lua 5.4 load() with binary-chunk support.
 local _b = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/"
 local _map = {}
 for _i = 1, #_b do _map[_b:sub(_i, _i)] = _i - 1 end
